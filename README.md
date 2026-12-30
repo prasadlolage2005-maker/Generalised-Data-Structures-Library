@@ -209,14 +209,7 @@ obj3.Display();
 
 **Prasad Lolage**
 
-Computer Engineering Student | C++ Programmer | Java Backend Developer
+Computer Engineer
 
 **GitHub:** [@Prasadlolage2005](https://github.com/prasadlolage2005-maker)
 
-## ⭐ Support
-
-If you find this project useful, consider giving this repository a ⭐.
-
----
-
-### Happy Coding! 🚀
