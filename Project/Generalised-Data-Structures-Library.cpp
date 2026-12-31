@@ -4,6 +4,16 @@
 
 ---------------------------------------------------------------------------------------*/
 
+////////////////////////////////////////////////////////////////////////////////
+//
+//  Description : Implementation of Generic Data Structures
+//                Singly Linear Linked List, Doubly Linear Linked List,
+//                Singly Circular Linked List, Doubly Circular Linked List,
+//                Generic Stack and Generic Queue.
+//  Author      : Prasad Nitin Lolage
+//  Date        : 30/12/2026
+//
+////////////////////////////////////////////////////////////////////////////////
 
 ////////////////////////////////////////////////////////////////////////////////////////
 //
